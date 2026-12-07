@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td width="46%" align="center" valign="middle">
-      <img src="./assets/furina.jpg" width="100%" alt="Furina" />
+      <img src="./assets/furina.gif" width="100%" alt="Furina" />
     </td>
     <td width="54%" valign="middle">
       <h1>Hi, I'm Ahmet Seyceri 👋</h1>
