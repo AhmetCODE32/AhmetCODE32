@@ -20,10 +20,20 @@
 
 ---
 
-### 🎭 Character Sheet
+### 🧰 Equipped Arsenal & Tech Logos
+
+<div align="center">
+  <img src="./assets/skills.svg" alt="Tech Stack Logos" />
+</div>
+
+---
+
+### 🎭 Character Sheet & Streak
 
 <div align="center">
   <img src="./assets/character-sheet.svg" width="840" alt="RPG Character Sheet" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com/?user=AhmetCODE32&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
