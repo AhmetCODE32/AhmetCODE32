@@ -1,0 +1,70 @@
+<svg width="760" height="150" viewBox="0 0 760 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; font-weight: 600; fill: #64748B; letter-spacing: 1.2px; }
+      .val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13px; font-weight: 600; fill: #E2E8F0; }
+      .pill { font-family: 'Fira Code', Consolas, monospace; font-size: 11.5px; fill: #93C5FD; }
+      .leg { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11.5px; fill: #CBD5E1; }
+      .pct { font-family: 'Fira Code', Consolas, monospace; font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="758" height="148" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Top Section: Stack -->
+  <text x="24" y="28" class="lbl">CORE STACK</text>
+  <text x="736" y="28" text-anchor="end" class="pct">@AhmetCODE32 · 10 Repos · Since 2023</text>
+
+  <g transform="translate(24, 40)">
+    <rect x="0" y="0" width="92" height="26" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="46" y="17" text-anchor="middle" class="pill">TypeScript</text>
+
+    <rect x="100" y="0" width="92" height="26" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="146" y="17" text-anchor="middle" class="pill">JavaScript</text>
+
+    <rect x="200" y="0" width="112" height="26" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="256" y="17" text-anchor="middle" class="pill">Flutter · Dart</text>
+
+    <rect x="320" y="0" width="64" height="26" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="352" y="17" text-anchor="middle" class="pill">Java</text>
+
+    <rect x="392" y="0" width="76" height="26" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="430" y="17" text-anchor="middle" class="pill">Node.js</text>
+
+    <rect x="476" y="0" width="104" height="26" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="528" y="17" text-anchor="middle" class="pill">MCP Servers</text>
+
+    <rect x="588" y="0" width="124" height="26" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="650" y="17" text-anchor="middle" class="pill">KubeJS · Forge</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="24" y1="84" x2="736" y2="84" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Bottom Section: Segmented Language Bar -->
+  <text x="24" y="104" class="lbl">LANGUAGE MIX</text>
+
+  <!-- Segmented Bar (width 712) -->
+  <clipPath id="barClip">
+    <rect x="24" y="114" width="712" height="7" rx="3.5"/>
+  </clipPath>
+  <g clip-path="url(#barClip)">
+    <rect x="24" y="114" width="589" height="7" fill="#38BDF8"/>
+    <rect x="615" y="114" width="67" height="7" fill="#60A5FA"/>
+    <rect x="684" y="114" width="30" height="7" fill="#FBBF24"/>
+    <rect x="716" y="114" width="20" height="7" fill="#475569"/>
+  </g>
+
+  <!-- Legend -->
+  <circle cx="29" cy="136" r="4" fill="#38BDF8"/>
+  <text x="38" y="140" class="leg">TypeScript <tspan class="pct">82.8%</tspan></text>
+
+  <circle cx="165" cy="136" r="4" fill="#60A5FA"/>
+  <text x="174" y="140" class="leg">Dart <tspan class="pct">9.4%</tspan></text>
+
+  <circle cx="262" cy="136" r="4" fill="#FBBF24"/>
+  <text x="271" y="140" class="leg">Java <tspan class="pct">4.2%</tspan></text>
+
+  <circle cx="358" cy="136" r="4" fill="#475569"/>
+  <text x="367" y="140" class="leg">JS / HTML / CSS <tspan class="pct">3.6%</tspan></text>
+</svg>
