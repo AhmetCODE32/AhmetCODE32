@@ -1,84 +1,74 @@
-<!-- Animated Wave Header -->
+<!-- Custom Animated Hero Banner (Hosted in Repo - Never Breaks) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=210&section=header&text=Ahmet%20Seyceri&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=AhmetCODE32%20%E2%80%A2%20Developer%20%26%20Builder&descAlignY=68&descSize=18" width="100%" alt="Ahmet Seyceri Header" />
+  <img src="./assets/hero-banner.svg" width="850" alt="Ahmet Seyceri Banner" />
 </div>
 
-<!-- Animated Typing Subtitle -->
+<!-- Animated Typing Subtitle & Profile Views -->
 <div align="center">
   <a href="https://github.com/AhmetCODE32">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Web+%26+Mobile+Developer;AI+%26+MCP+Tooling+Builder;Minecraft+Modpack+%26+Game+Systems+Architect" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Web+%26+Mobile+Developer;AI+%26+MCP+Tooling+Builder;Minecraft+Modpack+%26+Game+Systems+Architect" alt="Typing SVG" />
   </a>
-</div>
-
-<!-- Badges & Profile Views -->
-<div align="center">
-  <a href="https://github.com/AhmetCODE32">
-    <img src="https://img.shields.io/badge/GitHub-AhmetCODE32-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-  </a>
-  <a href="mailto:abilisimsin9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
-  </a>
+  <br/>
   <img src="https://komarev.com/ghpvc/?username=AhmetCODE32&color=0284c7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br/>
 
-<!-- Custom Animated Terminal Card (Hosted in Repo) -->
+<!-- Custom Animated Terminal Card -->
 <div align="center">
-  <img src="./assets/terminal.svg" width="800" alt="AhmetCODE32 Terminal" />
+  <img src="./assets/terminal.svg" width="850" alt="AhmetCODE32 Terminal" />
 </div>
 
 <br/>
 
----
-
-### 🚀 What I Build & Explore
-
-- 🤖 **AI & MCP Tooling:** Designing **Model Context Protocol (MCP) servers** and multi-agent automation pipelines (such as security & SEO auditing tools).
-- 🌐 **Full-Stack Web:** Crafting responsive, modern web experiences with **TypeScript**, **JavaScript**, **Node.js**, **HTML5**, and **CSS3**.
-- 📱 **Cross-Platform Mobile:** Developing mobile applications with **Flutter & Dart**.
-- 🎮 **Game & Modpack Engineering:** Architecting **Minecraft Forge Expert Modpacks** (`KubeJS`, custom multiblock machines, `FTB Quests`, investigation & puzzle mechanics) and experimenting with top-down game systems.
-
----
-
-### 🧰 Tech Stack
+## 🧰 Tech Stack & Ecosystem
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,java,dart,flutter,nodejs,html,css,git,vscode&theme=dark" alt="Tech Stack" />
-  </a>
+  <img src="./assets/tech-stack.svg" width="850" alt="Tech Stack Bento Grid" />
 </div>
 
----
+<br/>
 
-### 📌 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**mcp-security-seo-auditor**](https://github.com/AhmetCODE32/mcp-security-seo-auditor) | Model Context Protocol (MCP) server that audits codebases for security leaks (XSS, exposed API keys) and SEO optimization with persistent logs. | `JavaScript` · `MCP` |
-| [**rentgo**](https://github.com/AhmetCODE32/rentgo) | Cross-platform mobile application built for smooth user experience. | `Dart` · `Flutter` |
-| [**kenuz-syria**](https://github.com/AhmetCODE32/kenuz-syria) | Tourism web platform and interactive media showcase. | `TypeScript` · `Web` |
-| [**SmartStorage**](https://github.com/AhmetCODE32/SmartStorage) | Storage and system utility application. | `Java` |
-| [**TopDownGame**](https://github.com/AhmetCODE32/TopDownGame) | Top-down game development experiment. | `Game Dev` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/AhmetCODE32/mcp-security-seo-auditor">mcp-security-seo-auditor</a></h3>
+      <p>A comprehensive <b>Model Context Protocol (MCP)</b> server that audits codebases for security leaks (XSS, exposed API keys) and SEO optimization with persistent logs.</p>
+      <code>JavaScript</code> · <code>MCP</code> · <code>Security</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 <a href="https://github.com/AhmetCODE32/rentgo">rentgo</a></h3>
+      <p>Cross-platform mobile application engineered with a clean, responsive UI and native platform integrations.</p>
+      <code>Dart</code> · <code>Flutter</code> · <code>Mobile</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌍 <a href="https://github.com/AhmetCODE32/kenuz-syria">kenuz-syria</a></h3>
+      <p>Full-featured tourism web platform and rich media showcase built with modern frontend architecture.</p>
+      <code>TypeScript</code> · <code>HTML5</code> · <code>CSS3</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 <a href="https://github.com/AhmetCODE32/SmartStorage">SmartStorage</a> &amp; 🎮 <a href="https://github.com/AhmetCODE32/TopDownGame">TopDownGame</a></h3>
+      <p>Java-based storage &amp; system utility project alongside top-down game development experiments and custom Minecraft Forge modpack architecture.</p>
+      <code>Java</code> · <code>KubeJS</code> · <code>Game Dev</code>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-### 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AhmetCODE32&theme=tokyonight" width="820" alt="GitHub Profile Details" />
+  <img src="./assets/github-stats.svg" width="850" alt="GitHub Snapshot & Top Languages" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhmetCODE32&theme=tokyonight" height="175" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AhmetCODE32&theme=tokyonight" height="175" alt="Top Languages" />
-</div>
+<br/>
 
+<!-- Custom Animated Footer -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=AhmetCODE32&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<!-- Animated Wave Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e293b,100:0f172a&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="850" alt="Footer" />
 </div>

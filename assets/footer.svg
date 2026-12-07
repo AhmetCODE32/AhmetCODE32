@@ -1,0 +1,20 @@
+<svg width="850" height="90" viewBox="0 0 850 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      .ft { font-family: 'Fira Code', Consolas, monospace; font-size: 13px; fill: #94A3B8; }
+      @keyframes waveF {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-30px); }
+      }
+      .wf { animation: waveF 7s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="846" height="86" rx="14" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M-40 42 Q 160 12, 380 42 T 780 42 T 940 42 L 940 90 L -40 90 Z" fill="url(#fGrad)" class="wf"/>
+  <text x="425" y="54" text-anchor="middle" class="ft">Thanks for stopping by!  ·  github.com/AhmetCODE32</text>
+</svg>
