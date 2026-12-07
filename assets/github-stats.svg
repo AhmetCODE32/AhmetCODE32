@@ -1,10 +1,10 @@
-<svg width="850" height="210" viewBox="0 0 850 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="205" viewBox="0 0 850 205" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
-      .h { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 16px; font-weight: 700; fill: #F8FAFC; }
-      .k { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13px; fill: #94A3B8; }
+      .h { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; fill: #F8FAFC; }
+      .k { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13px; fill: #93C5FD; }
       .v { font-family: 'Fira Code', Consolas, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
-      .pct { font-family: 'Fira Code', Consolas, monospace; font-size: 12px; fill: #CBD5E1; }
+      .pct { font-family: 'Fira Code', Consolas, monospace; font-size: 12px; fill: #FDE68A; }
       @keyframes growBar {
         from { transform: scaleX(0); }
         to { transform: scaleX(1); }
@@ -13,46 +13,42 @@
     </style>
   </defs>
 
-  <!-- Left Card: Profile Overview -->
-  <rect x="2" y="2" width="412" height="206" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
-  <text x="24" y="34" class="h">⚡ GitHub Snapshot</text>
+  <!-- Left Card -->
+  <rect x="2" y="2" width="412" height="201" rx="14" fill="#070D1D" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="24" y="34" class="h">💧 GitHub Snapshot</text>
   <line x1="24" y1="48" x2="390" y2="48" stroke="#1E293B" stroke-width="1"/>
 
   <text x="24" y="78" class="k">Developer</text>
   <text x="390" y="78" text-anchor="end" class="v">Ahmet Seyceri (@AhmetCODE32)</text>
 
-  <text x="24" y="108" class="k">Member Since</text>
+  <text x="24" y="108" class="k">Joined GitHub</text>
   <text x="390" y="108" text-anchor="end" class="v">January 2023</text>
 
   <text x="24" y="138" class="k">Public Repositories</text>
   <text x="390" y="138" text-anchor="end" class="v">10 Repositories</text>
 
-  <text x="24" y="168" class="k">Primary Focus</text>
-  <text x="390" y="168" text-anchor="end" class="v" style="fill: #34D399;">Web · Flutter · MCP · Modpacks</text>
+  <text x="24" y="168" class="k">Focus</text>
+  <text x="390" y="168" text-anchor="end" class="v" style="fill: #FBBF24;">Web · Flutter · MCP · Modpacks</text>
 
-  <!-- Right Card: Language Breakdown -->
-  <rect x="436" y="2" width="412" height="206" rx="14" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5"/>
-  <text x="458" y="34" class="h">📊 Top Languages</text>
+  <!-- Right Card -->
+  <rect x="436" y="2" width="412" height="201" rx="14" fill="#070D1D" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="458" y="34" class="h">✨ Top Languages</text>
   <line x1="458" y1="48" x2="824" y2="48" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- TypeScript -->
   <text x="458" y="74" class="k" style="fill: #E2E8F0; font-weight: 600;">TypeScript</text>
   <text x="824" y="74" text-anchor="end" class="pct">82.8%</text>
   <rect x="458" y="82" width="366" height="8" rx="4" fill="#1E293B"/>
-  <rect x="458" y="82" width="303" height="8" rx="4" fill="#3178C6" class="bar"/>
+  <rect x="458" y="82" width="303" height="8" rx="4" fill="#38BDF8" class="bar"/>
 
-  <!-- Dart -->
   <text x="458" y="114" class="k" style="fill: #E2E8F0; font-weight: 600;">Dart (Flutter)</text>
   <text x="824" y="114" text-anchor="end" class="pct">9.4%</text>
   <rect x="458" y="122" width="366" height="8" rx="4" fill="#1E293B"/>
-  <rect x="458" y="122" width="44" height="8" rx="4" fill="#38BDF8" class="bar"/>
+  <rect x="458" y="122" width="44" height="8" rx="4" fill="#60A5FA" class="bar"/>
 
-  <!-- Java -->
   <text x="458" y="154" class="k" style="fill: #E2E8F0; font-weight: 600;">Java</text>
   <text x="824" y="154" text-anchor="end" class="pct">4.2%</text>
   <rect x="458" y="162" width="366" height="8" rx="4" fill="#1E293B"/>
-  <rect x="458" y="162" width="24" height="8" rx="4" fill="#FB923C" class="bar"/>
+  <rect x="458" y="162" width="24" height="8" rx="4" fill="#FBBF24" class="bar"/>
 
-  <!-- JS / HTML / CSS -->
-  <text x="458" y="190" class="k" style="fill: #94A3B8; font-size: 11px;">+ JavaScript, HTML5, CSS3 &amp; C++</text>
+  <text x="458" y="188" class="k" style="fill: #64748B; font-size: 11px;">+ JavaScript, HTML5, CSS3 &amp; C++</text>
 </svg>
