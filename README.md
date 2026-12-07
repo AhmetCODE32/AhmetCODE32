@@ -1,55 +1,44 @@
-<img align="right" src="./assets/furina.gif" width="330" alt="Furina" />
+<img align="right" src="./assets/furina.gif" width="320" alt="Furina" />
 
-# ✦ Ahmet Seyceri
-**`CLASS: Full-Stack & Modpack Architect`** · **`VISION: Hydro`**
+# Hey, I'm Ahmet 👋
 
 <a href="https://github.com/AhmetCODE32">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1100&color=38BDF8&vCenter=true&width=440&lines=LVL+2023%2B+%C2%B7+10+Repositories+Forged;Building+TypeScript+Web+%26+Flutter+Apps;Crafting+MCP+Servers+%26+Minecraft+Modpacks" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&vCenter=true&width=420&lines=Full-Stack+Web+%26+Mobile+Developer;MCP+%26+AI+Tooling+Builder;Minecraft+Modpack+Architect" alt="Typing SVG" />
 </a>
 
-> *"Every codebase is a stage—build with precision, style, and curiosity."*
+I'm **Ahmet Seyceri** (`@AhmetCODE32`) — a developer building web platforms, mobile apps, AI developer tools, and custom Minecraft modpacks.
 
-- ⚔️ **Main:** Web Platforms (`TypeScript` · `Node.js`) & Mobile (`Flutter` · `Dart`)
-- 🛡️ **Tooling:** Model Context Protocol (`MCP`) & Multi-Agent Workflows
-- 🎮 **Worldbuilding:** Expert Minecraft Forge Modpacks (`Java` · `KubeJS`)
-- 📫 **Guild Mail:** [abilisimsin9@gmail.com](mailto:abilisimsin9@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=AhmetCODE32&color=0284c7&style=for-the-badge&label=ADVENTURE+VIEWS" alt="Profile Views" />
+- 🌐 **Web & Tooling:** TypeScript, JavaScript, Node.js, MCP Servers
+- 📱 **Mobile:** Flutter & Dart
+- 🎮 **Modding & Games:** Java, KubeJS, Minecraft Forge
+- 📫 **Contact:** [abilisimsin9@gmail.com](mailto:abilisimsin9@gmail.com)
 
 <br clear="both"/>
 
 ---
 
-### 🧰 Equipped Arsenal & Tech Logos
+### 🛠️ Tech Stack
 
 <div align="center">
-  <img src="./assets/skills.svg" alt="Tech Stack Logos" />
+  <img src="./assets/skills.svg" alt="Tech Stack" />
 </div>
 
 ---
 
-### 🎭 Character Sheet & Streak
+### 🚀 Projects
+
+- [**mcp-security-seo-auditor**](https://github.com/AhmetCODE32/mcp-security-seo-auditor) — MCP server that audits codebases for security leaks (XSS, exposed API keys) and SEO issues with persistent logs (`JavaScript`)
+- [**rentgo**](https://github.com/AhmetCODE32/rentgo) — Cross-platform mobile application (`Flutter · Dart`)
+- [**kenuz-syria**](https://github.com/AhmetCODE32/kenuz-syria) — Tourism web platform and media showcase (`TypeScript`)
+- [**SmartStorage**](https://github.com/AhmetCODE32/SmartStorage) — Storage and system utility project (`Java`)
+- [**TopDownGame**](https://github.com/AhmetCODE32/TopDownGame) — Top-down game development experiment
+
+---
+
+### 📈 GitHub Stats
 
 <div align="center">
-  <img src="./assets/character-sheet.svg" width="840" alt="RPG Character Sheet" />
-  <br/><br/>
   <img src="https://streak-stats.demolab.com/?user=AhmetCODE32&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-### 📜 Quest Log
-
-<div align="center">
-  <a href="https://github.com/AhmetCODE32/mcp-security-seo-auditor"><img src="./assets/proj-mcp.svg" width="415" alt="mcp-security-seo-auditor" /></a>
-  <a href="https://github.com/AhmetCODE32/rentgo"><img src="./assets/proj-rentgo.svg" width="415" alt="rentgo" /></a>
-  <br/>
-  <a href="https://github.com/AhmetCODE32/kenuz-syria"><img src="./assets/proj-kenuz.svg" width="415" alt="kenuz-syria" /></a>
-  <a href="https://github.com/AhmetCODE32/SmartStorage"><img src="./assets/proj-java.svg" width="415" alt="SmartStorage and TopDownGame" /></a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/footer.svg" width="840" alt="Footer" />
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=AhmetCODE32&color=0284c7&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>
