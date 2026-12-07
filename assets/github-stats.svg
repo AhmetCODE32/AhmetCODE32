@@ -5,11 +5,6 @@
       .k { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13px; fill: #93C5FD; }
       .v { font-family: 'Fira Code', Consolas, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
       .pct { font-family: 'Fira Code', Consolas, monospace; font-size: 12px; fill: #FDE68A; }
-      @keyframes growBar {
-        from { transform: scaleX(0); }
-        to { transform: scaleX(1); }
-      }
-      .bar { transform-origin: left center; animation: growBar 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     </style>
   </defs>
 
@@ -38,17 +33,17 @@
   <text x="458" y="74" class="k" style="fill: #E2E8F0; font-weight: 600;">TypeScript</text>
   <text x="824" y="74" text-anchor="end" class="pct">82.8%</text>
   <rect x="458" y="82" width="366" height="8" rx="4" fill="#1E293B"/>
-  <rect x="458" y="82" width="303" height="8" rx="4" fill="#38BDF8" class="bar"/>
+  <rect x="458" y="82" width="303" height="8" rx="4" fill="#38BDF8"/>
 
   <text x="458" y="114" class="k" style="fill: #E2E8F0; font-weight: 600;">Dart (Flutter)</text>
   <text x="824" y="114" text-anchor="end" class="pct">9.4%</text>
   <rect x="458" y="122" width="366" height="8" rx="4" fill="#1E293B"/>
-  <rect x="458" y="122" width="44" height="8" rx="4" fill="#60A5FA" class="bar"/>
+  <rect x="458" y="122" width="44" height="8" rx="4" fill="#60A5FA"/>
 
   <text x="458" y="154" class="k" style="fill: #E2E8F0; font-weight: 600;">Java</text>
   <text x="824" y="154" text-anchor="end" class="pct">4.2%</text>
   <rect x="458" y="162" width="366" height="8" rx="4" fill="#1E293B"/>
-  <rect x="458" y="162" width="24" height="8" rx="4" fill="#FBBF24" class="bar"/>
+  <rect x="458" y="162" width="24" height="8" rx="4" fill="#FBBF24"/>
 
   <text x="458" y="188" class="k" style="fill: #64748B; font-size: 11px;">+ JavaScript, HTML5, CSS3 &amp; C++</text>
 </svg>
