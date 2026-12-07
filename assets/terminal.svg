@@ -1,0 +1,72 @@
+<svg width="800" height="270" viewBox="0 0 800 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.7"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, monospace; font-size: 14px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #94A3B8; }
+      .prompt { fill: #38BDF8; font-weight: 700; }
+      .cmd { fill: #E2E8F0; font-weight: 600; }
+      .out { fill: #A5B4FC; }
+      .accent { fill: #34D399; }
+      .muted { fill: #64748B; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; r: 4; }
+        50% { opacity: 0.4; r: 5.5; }
+      }
+      @keyframes fadeSlide {
+        from { opacity: 0; transform: translateY(4px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .cursor { animation: blink 1s infinite; fill: #38BDF8; }
+      .live-dot { animation: pulse 2s ease-in-out infinite; fill: #34D399; }
+      .l1 { animation: fadeSlide 0.5s ease-out 0.1s both; }
+      .l2 { animation: fadeSlide 0.5s ease-out 0.3s both; }
+      .l3 { animation: fadeSlide 0.5s ease-out 0.5s both; }
+      .l4 { animation: fadeSlide 0.5s ease-out 0.7s both; }
+      .l5 { animation: fadeSlide 0.5s ease-out 0.9s both; }
+    </style>
+  </defs>
+
+  <!-- Card Background & Glowing Border -->
+  <rect x="2" y="2" width="796" height="266" rx="14" fill="#0F172A" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Top Bar -->
+  <path d="M2 16C2 8.26801 8.26801 2 16 2H784C791.732 2 798 8.26801 798 16V38H2V16Z" fill="#1E293B"/>
+  <circle cx="24" cy="20" r="6" fill="#EF4444"/>
+  <circle cx="44" cy="20" r="6" fill="#F59E0B"/>
+  <circle cx="64" cy="20" r="6" fill="#10B981"/>
+  <text x="400" y="24" text-anchor="middle" class="title">ahmet@github: ~/AhmetCODE32 — zsh</text>
+
+  <!-- Live Status Pill -->
+  <circle cx="722" cy="20" r="4" class="live-dot"/>
+  <text x="734" y="24" class="title" style="fill: #34D399; font-weight: 600;">ONLINE</text>
+
+  <!-- Terminal Lines -->
+  <g class="l1">
+    <text x="26" y="72" class="mono"><tspan class="prompt">❯ </tspan><tspan class="cmd">whoami</tspan></text>
+    <text x="44" y="94" class="mono out">Ahmet Seyceri (@AhmetCODE32) — Developer &amp; Builder</text>
+  </g>
+
+  <g class="l2">
+    <text x="26" y="124" class="mono"><tspan class="prompt">❯ </tspan><tspan class="cmd">cat ./skills.txt</tspan></text>
+    <text x="44" y="146" class="mono accent">TypeScript · JavaScript · Dart (Flutter) · Java · Node.js · KubeJS</text>
+  </g>
+
+  <g class="l3">
+    <text x="26" y="176" class="mono"><tspan class="prompt">❯ </tspan><tspan class="cmd">echo $CURRENT_FOCUS</tspan></text>
+    <text x="44" y="198" class="mono out">MCP Servers · Multi-Agent AI Workflows · Custom Minecraft Modpacks</text>
+  </g>
+
+  <g class="l4">
+    <text x="26" y="234" class="mono"><tspan class="prompt">❯ </tspan><tspan class="muted">ready to build something awesome</tspan></text>
+    <rect x="336" y="220" width="9" height="17" rx="2" class="cursor"/>
+  </g>
+</svg>
