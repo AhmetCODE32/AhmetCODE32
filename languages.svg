@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="220" viewBox="0 0 490 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1f"/><stop offset="1" stop-color="#0d2350"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".6" stop-color="#7dd3fc" stop-opacity=".35"/><stop offset="1" stop-color="#f5c56b"/></linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#f5c56b"/></linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="488" height="218" rx="16"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif; }
+    .in { animation: in .7s ease-out both; }
+    @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    .w { animation: w 9s linear infinite; }
+    @keyframes w { from { transform: translateX(0); } to { transform: translateX(-240px); } }
+    
+    .seg { transform-box: fill-box; transform-origin: left; animation: grow .9s cubic-bezier(.3,.8,.3,1) both; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="490" height="220" fill="url(#bg)"/>
+    <path class="w" fill="#0ea5e9" fill-opacity=".09" d="M0 200 Q60 188 120 200 T240 200 T360 200 T480 200 T600 200 T720 200 V220 H0Z"/>
+  </g>
+  <rect x="1" y="1" width="488" height="218" rx="16" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+  <path d="M30 22 l5 9 -5 9 -5 -9z" fill="#f5c56b"/>
+  <text x="44" y="37" font-size="18" font-weight="700" fill="#e0f7ff">Most Used Languages</text>
+  <defs><clipPath id="bar"><rect x="25" y="58" width="440" height="12" rx="6"/></clipPath></defs>
+  <rect x="25" y="58" width="440" height="12" rx="6" fill="#1e3a5f"/>
+  <g clip-path="url(#bar)">
+    <rect class="seg" x="25.0" y="58" width="371.6" height="12" fill="#3178c6" style="animation-delay:0.20s"/>
+    <rect class="seg" x="396.6" y="58" width="41.5" height="12" fill="#00b4ab" style="animation-delay:0.30s"/>
+    <rect class="seg" x="438.0" y="58" width="18.8" height="12" fill="#b07219" style="animation-delay:0.40s"/>
+    <rect class="seg" x="456.8" y="58" width="3.8" height="12" fill="#e34c26" style="animation-delay:0.50s"/>
+    <rect class="seg" x="460.5" y="58" width="3.3" height="12" fill="#f1e05a" style="animation-delay:0.60s"/>
+    <rect class="seg" x="463.9" y="58" width="2.0" height="12" fill="#663399" style="animation-delay:0.70s"/>
+    <rect class="seg" x="465.9" y="58" width="2.0" height="12" fill="#475569" style="animation-delay:0.80s"/>
+  </g>
+  <g class="in" style="animation-delay:0.40s">
+    <circle cx="35" cy="99" r="5" fill="#3178c6"/>
+    <text x="48" y="104" font-size="14" fill="#e0f7ff">TypeScript</text>
+    <text x="225" y="104" font-size="13" fill="#94a3b8" text-anchor="end">84.4%</text>
+  </g>
+  <g class="in" style="animation-delay:0.50s">
+    <circle cx="260" cy="99" r="5" fill="#00b4ab"/>
+    <text x="273" y="104" font-size="14" fill="#e0f7ff">Dart</text>
+    <text x="450" y="104" font-size="13" fill="#94a3b8" text-anchor="end">9.4%</text>
+  </g>
+  <g class="in" style="animation-delay:0.60s">
+    <circle cx="35" cy="127" r="5" fill="#b07219"/>
+    <text x="48" y="132" font-size="14" fill="#e0f7ff">Java</text>
+    <text x="225" y="132" font-size="13" fill="#94a3b8" text-anchor="end">4.3%</text>
+  </g>
+  <g class="in" style="animation-delay:0.70s">
+    <circle cx="260" cy="127" r="5" fill="#e34c26"/>
+    <text x="273" y="132" font-size="14" fill="#e0f7ff">HTML</text>
+    <text x="450" y="132" font-size="13" fill="#94a3b8" text-anchor="end">0.9%</text>
+  </g>
+  <g class="in" style="animation-delay:0.80s">
+    <circle cx="35" cy="155" r="5" fill="#f1e05a"/>
+    <text x="48" y="160" font-size="14" fill="#e0f7ff">JavaScript</text>
+    <text x="225" y="160" font-size="13" fill="#94a3b8" text-anchor="end">0.8%</text>
+  </g>
+  <g class="in" style="animation-delay:0.90s">
+    <circle cx="260" cy="155" r="5" fill="#663399"/>
+    <text x="273" y="160" font-size="14" fill="#e0f7ff">CSS</text>
+    <text x="450" y="160" font-size="13" fill="#94a3b8" text-anchor="end">0.2%</text>
+  </g>
+  <g class="in" style="animation-delay:1.00s">
+    <circle cx="35" cy="183" r="5" fill="#475569"/>
+    <text x="48" y="188" font-size="14" fill="#e0f7ff">Other</text>
+    <text x="225" y="188" font-size="13" fill="#94a3b8" text-anchor="end">0.1%</text>
+  </g>
+</svg>

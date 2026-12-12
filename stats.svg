@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="220" viewBox="0 0 490 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1f"/><stop offset="1" stop-color="#0d2350"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".6" stop-color="#7dd3fc" stop-opacity=".35"/><stop offset="1" stop-color="#f5c56b"/></linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#f5c56b"/></linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="488" height="218" rx="16"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif; }
+    .in { animation: in .7s ease-out both; }
+    @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    .w { animation: w 9s linear infinite; }
+    @keyframes w { from { transform: translateX(0); } to { transform: translateX(-240px); } }
+    
+    .ring { animation: ring 1.6s cubic-bezier(.3,.8,.3,1) both .3s; }
+    @keyframes ring { from { stroke-dashoffset: 326.7; } to { stroke-dashoffset: 0; } }
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="490" height="220" fill="url(#bg)"/>
+    <path class="w" fill="#0ea5e9" fill-opacity=".09" d="M0 200 Q60 188 120 200 T240 200 T360 200 T480 200 T600 200 T720 200 V220 H0Z"/>
+  </g>
+  <rect x="1" y="1" width="488" height="218" rx="16" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+  <path d="M30 22 l5 9 -5 9 -5 -9z" fill="#f5c56b"/>
+  <text x="44" y="37" font-size="18" font-weight="700" fill="#e0f7ff">GitHub Stats</text>
+  <g class="in" style="animation-delay:0.15s">
+    <circle cx="32" cy="73" r="3.5" fill="#38bdf8"/>
+    <text x="46" y="78" font-size="14" fill="#94a3b8">Contributions (last year)</text>
+    <text x="300" y="78" font-size="14" font-weight="700" fill="#e0f7ff" text-anchor="end">88</text>
+  </g>
+  <g class="in" style="animation-delay:0.27s">
+    <circle cx="32" cy="99" r="3.5" fill="#38bdf8"/>
+    <text x="46" y="104" font-size="14" fill="#94a3b8">Original repositories</text>
+    <text x="300" y="104" font-size="14" font-weight="700" fill="#e0f7ff" text-anchor="end">9</text>
+  </g>
+  <g class="in" style="animation-delay:0.39s">
+    <circle cx="32" cy="125" r="3.5" fill="#38bdf8"/>
+    <text x="46" y="130" font-size="14" fill="#94a3b8">Total stars earned</text>
+    <text x="300" y="130" font-size="14" font-weight="700" fill="#e0f7ff" text-anchor="end">1</text>
+  </g>
+  <g class="in" style="animation-delay:0.51s">
+    <circle cx="32" cy="151" r="3.5" fill="#38bdf8"/>
+    <text x="46" y="156" font-size="14" fill="#94a3b8">Followers</text>
+    <text x="300" y="156" font-size="14" font-weight="700" fill="#e0f7ff" text-anchor="end">2</text>
+  </g>
+  <g class="in" style="animation-delay:0.63s">
+    <circle cx="32" cy="177" r="3.5" fill="#38bdf8"/>
+    <text x="46" y="182" font-size="14" fill="#94a3b8">On GitHub since</text>
+    <text x="300" y="182" font-size="14" font-weight="700" fill="#e0f7ff" text-anchor="end">2023</text>
+  </g>
+  <circle cx="395" cy="118" r="52" fill="none" stroke="#1e3a5f" stroke-width="8"/>
+  <circle class="ring" cx="395" cy="118" r="52" fill="none" stroke="url(#ring)" stroke-width="8" stroke-linecap="round"
+          stroke-dasharray="326.7" transform="rotate(-90 395 118)"/>
+  <text x="395" y="122" text-anchor="middle" font-size="30" font-weight="800" fill="#e0f7ff">88</text>
+  <text x="395" y="142" text-anchor="middle" font-size="11" letter-spacing="1" fill="#7dd3fc">CONTRIBUTIONS</text>
+</svg>
